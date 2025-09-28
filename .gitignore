@@ -1,0 +1,24 @@
+# --- env & secrets ---
+.env
+*.local.env
+env/*.local.env
+secrets/
+*.secret
+
+# --- runtime artifacts ---
+var/logs/
+var/state/
+var/data/
+volumes/
+**/*.log
+*.pid
+*.sock
+
+# --- OS/editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- containers/dev ---
+docker-compose.override.yml
